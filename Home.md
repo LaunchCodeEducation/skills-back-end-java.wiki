@@ -1,0 +1,16 @@
+Class # | Topics | Learning Objectives
+--------|--------|---------------------
+1 | Intro to Java; Setup  | [Class 1 Objectives](Class-1-Learning-Objectives)
+2 | Control Flow and Collections | [Class 2 Objectives](Class-2-Learning-Objectives)
+3 | MVC and HTTP redux; Hello, Spring Boot; Gradle | [Class 3 Objectives](Class-3-Learning-Objectives)
+4 | Views and Thymeleaf Templates | [Class 4 Objectives](Class-4-Learning-Objectives)
+5 | Objects and Data | [Class 5 Objectives](Class-5-Learning-Objectives)
+6 | Objects and Behavior | [Class 6 Objectives](Class-6-Learning-Objectives)
+7 | Inheritance  | [Class 7 Objectives](Class-7-Learning-Objectives)
+8 | Model Classes in Spring Boot, Model Binding | [Class 8 Objectives](Class-8-Learning-Objectives)
+9 | Model Validation | [Class 9 Objectives](Class-9-Learning-Objectives)
+10 | Exceptions | [Class 10 Objectives](Class-10-Learning-Objectives)
+11 | Interfaces and Polymorphism | [Class 11 Objectives](Class-11-Learning-Objectives)
+12 | Spring Data Part I: ORM, Storing Objects, One-to-Many Relationships | [Class 12 Objectives](Class-12-Learning-Objectives)
+13 | Spring Data Part II: Many-to-Many Relationships, Query Creation | [Class 13 Objectives](Class-13-Learning-Objectives)
+14 | Java Apps Beyond LC101 | [Class 14 Objectives](Class-14-Learning-Objectives)
